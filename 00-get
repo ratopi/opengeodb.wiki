@@ -1,0 +1,15 @@
+#!/bin/bash
+
+wget -q -O - 'http://opengeodb.giswiki.org/wiki/Spezial:Alle_Seiten' |
+	egrep -o '<a.*href="/wiki/[^"]*"' |
+	sed -e 's:.*href="/wiki/::' -e 's:".*::' |
+	grep -v '^Spezial:' |
+	while read p; do
+
+		wget -O - "http://opengeodb.giswiki.org/index.php?action=edit&title=$p" |
+			grep -A10000 '<textarea' |
+			grep -B10000 '</textarea>' |
+			sed -e 's:</textarea>.*::' -e 's:.*<textarea[^>]*>::' > "$p.md"
+
+	done
+

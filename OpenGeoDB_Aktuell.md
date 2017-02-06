@@ -1,0 +1,2 @@
+#REDIRECT [[Vorlage:News OpenGeoDB]]
+

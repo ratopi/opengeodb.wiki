@@ -1,0 +1,2 @@
+{{:OpenGeoDB Lizenz}}
+

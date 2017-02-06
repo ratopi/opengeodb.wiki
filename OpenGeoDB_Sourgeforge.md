@@ -1,0 +1,2 @@
+#redirect [[OpenGeoDB:Schnelllöschen]]
+

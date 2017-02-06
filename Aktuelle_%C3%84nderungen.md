@@ -1,0 +1,2 @@
+#REDIRECT [[Spezial:Recentchanges]]
+
